@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Library of books</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="main-header">
+        <div class="wrapper">
+            <div class="main-flex">
+                <div class="main-logo">
+                    <img src="images/BookCafe.svg">
+                </div>
+                <div class="home-content">
+                    <ul>
+                        <li><a href="bookcafe.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="catagories.html">READ BOOKS</a></li>
+                        <li><a href="formpage.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="wrapper">
+        <div class="row py-5">
+            <div class="col-lg-3 col-md-3 col-12">
+                <div class="cat-section">
+                    <h5 class="cat-headings">CATAGORIES</h5>
+                    <ul class="nav nav-tabs custom-tabs" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">Thriller</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Vampire</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact-tab-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Dark Fiction</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="disabled-tab" data-bs-toggle="tab" data-bs-target="#disabled-tab-pane" type="button" role="tab" aria-controls="disabled-tab-pane" aria-selected="false">Historical</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="scifi" data-bs-toggle="tab" data-bs-target="#scifi-tab-pane" type="button" role="tab" aria-controls="disabled-tab-pane" aria-selected="false">Sci-fi</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-lg-9 col-md-9 col-12">
+
+                <div class="tab-content" id="myTabContent">
+                    <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+                        <div class="blue-bg">
+                            <div class="wrapper">
+                                <div class="sec-flex cat-flex">
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\theriddle.png">
+                                            </div>
+                                            <h2>The Riddle Of The Sand</h2>
+                                            <h6>By Erskine Childers</h6>
+                                            <div class="button-class">
+                                                <a href="images/05. The Riddle of the Sands Author Erskine Childers.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\theseven.png">
+                                            </div>
+                                            <h2>The House Of The Seven Gables</h2>
+                                            <h6>By Nathaniel Hawthorne</h6>
+                                            <div class="button-class">
+                                                <a href="images/the-house-of-the-seven-roofs-nathaniel-hawthorne.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\Agent.png">
+                                            </div>
+                                            <h2>The secret Agent</h2>
+                                            <h6>By Joseph Conrad
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/04. The Secret Agent by Joseph Conrad.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\damsel.png">
+                                            </div>
+                                            <h2>A Damsel in Distress</h2>
+                                            <h6>By P. G. Wodehouse</h6>
+                                            <div class="button-class">
+                                                <a href="images/5. A Damsel in Distress Author P G Wodehouse.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\cloudswitnesss.png">
+                                            </div>
+                                            <h2>Clouds of Witness</h2>
+                                            <h6>By Dorothy L. Sayers</h6>
+                                            <div class="button-class">
+                                                <a href="images/07. Clouds of Witness Author Dorothy L. Sayers.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\thesecretadv.png">
+                                            </div>
+                                            <h2>The Secret Adversary </h2>
+                                            <h6>By Agatha Christie </h6>
+                                            <div class="button-class">
+                                                <a href="images/11. The Secret Adversary Author Agatha Christie.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+                        <div class="blue-bg">
+                            <div class="wrapper">
+                                <div class="sec-flex cat-flex">
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\carmila.png">
+                                            </div>
+                                            <h2>Carmilla</h2>
+                                            <h6>By Joseph Sheridan Le Fanu</h6>
+                                            <div class="button-class">
+                                                <a href="images/carmilla-joseph-sheridan-le-fanu.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\dracula.png">
+                                            </div>
+                                            <h2>Dracula</h2>
+                                            <h6>By Bram Stoker</h6>
+                                            <div class="button-class">
+                                                <a href="images/dracula-bram-stoker.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\vampyre.png">
+                                            </div>
+                                            <h2>The vampyre</h2>
+                                            <h6>By John William Polidori
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/2. The Vampyre Author John William Polidori.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\theotranto.png">
+                                            </div>
+                                            <h2>The Castle Of Otranto</h2>
+                                            <h6>By Horace Walpole</h6>
+                                            <div class="button-class">
+                                                <a href="images/3. The Castle of Otranto Author Horace Walpole.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\ligeia.png">
+                                            </div>
+                                            <h2>Ligeia</h2>
+                                            <h6>By Edgar Allan Poe</h6>
+                                            <div class="button-class">
+                                                <a href="images/4. Ligeia Author Edgar Allan Poe.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="c:\Users\DELL\Desktop\web designing\My-Project\images\blackvampire.png">
+                                            </div>
+                                            <h2>The Black Vampyre; A Legend of St. Domingo (1819)</h2>
+                                            <h6>By Uriah Derick D’Arcy</h6>
+                                            <div class="button-class">
+                                                <a href="images/5. The Black Vampyre A Legend of St Domingo Author Uriah Derick DArcy.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="tab-pane fade" id="contact-tab-pane" role="tabpanel" aria-labelledby="contact-tab" tabindex="0">
+                        <div class="blue-bg">
+                            <div class="wrapper">
+                                <div class="sec-flex cat-flex">
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\arabella.png">
+                                            </div>
+                                            <h2>Arabella</h2>
+                                            <h6>By Georgette Heyer
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/15. Arabella Author Anonymous.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\theladyofcamellias.png">
+                                            </div>
+                                            <h2>The Lady Of The Camellias</h2>
+                                            <h6>By Alexandre Dumas
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/TheLadyoftheCamellias_10175789.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\jane.png">
+                                            </div>
+                                            <h2>jane eyre</h2>
+                                            <h6>By Charlotte Brontë
+
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/05. Jane Eyre author Charlotte Bronte.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\blue-train.png">
+                                            </div>
+                                            <h2>The Mystery Of The Blue Train</h2>
+                                            <h6>By Agatha Christie </h6>
+                                            <div class="button-class">
+                                                <a href="images/6.The Mystery of the Blue Train Author Agatha Christie.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\thescarletletter.png">
+                                            </div>
+                                            <h2>The Scarlet Letter</h2>
+                                            <h6>By Nathaniel Hawthorne</h6>
+                                            <div class="button-class">
+                                                <a href="images/the-scarlet-letter-nathaniel-hawthorne.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\innocence.png">
+                                            </div>
+                                            <h2>The Age Of Innocence</h2>
+                                            <h6>By Edith Wharton</h6>
+                                            <div class="button-class">
+                                                <a href="images/08. The Age of Innocence author Edith Wharton.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="disabled-tab-pane" role="tabpanel" aria-labelledby="disabled-tab" tabindex="0">
+                        <div class="blue-bg">
+                            <div class="wrapper">
+                                <div class="sec-flex cat-flex">
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\lesmiserables.png">
+                                            </div>
+                                            <h2>Les Miserables</h2>
+                                            <h6>By Victor-Marie Hugo
+
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/Les Miserables.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\2cities.png">
+                                            </div>
+                                            <h2>The Tale Of Two Cities</h2>
+                                            <h6>By Charles Dickens
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/2city12p.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\george.png">
+                                            </div>
+                                            <h2>1984</h2>
+                                            <h6>By George Orwell
+
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/Orwell-1949 1984.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\sleepyhollow.png">
+                                            </div>
+                                            <h2>The Legend Of Sleepy Hollow</h2>
+                                            <h6>By Washington Irving</h6>
+                                            <div class="button-class">
+                                                <a href="images/03. The Legend of Sleepy Hollow Author Washington Irving.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\monkey.png">
+                                            </div>
+                                            <h2>The Monkey’s Paw</h2>
+                                            <h6>By Kyrene School District</h6>
+                                            <div class="button-class">
+                                                <a href="images/10. The Monkey’s Paw (Article) Author Kyrene School District -Best Schools in Tempe, Chandler.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\maya.png">
+                                            </div>
+                                            <h2>Maya Creator Gods</h2>
+                                            <h6>By Karen Bassie</h6>
+                                            <div class="button-class">
+                                                <a href="images/1. Maya Creator Gods Author Karen Bassie.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="scifi-tab-pane" role="tabpanel" aria-labelledby="disabled-tab" tabindex="0">
+                        <div class="blue-bg">
+                            <div class="wrapper">
+                                <div class="sec-flex cat-flex">
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\themonstermen.png">
+                                            </div>
+                                            <h2>The Monster Men</h2>
+                                            <h6>By Edgar Rice Burroughs
+
+
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/04. The Monster Men author Edgar Rice Burroughs.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\warinair.png">
+                                            </div>
+                                            <h2>The War in the Air</h2>
+                                            <h6>By H. G. Wells
+
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/09. The War in the Air author H.G. Wells.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\suncity.png">
+                                            </div>
+                                            <h2>The City Of The Sun</h2>
+                                            <h6>By Tommaso Campanella
+
+                                            </h6>
+                                            <div class="button-class">
+                                                <a href="images/20. The City of the Sun author Tommaso Campanella.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\moon-one.png">
+                                            </div>
+                                            <h2>A Voyage to the Moon</h2>
+                                            <h6>By Cyrano de Bergerac </h6>
+                                            <div class="button-class">
+                                                <a href="images/01. A Voyage to the Moon author Cyrano de Bergera.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\fromthemoon.png">
+                                            </div>
+                                            <h2>From the Earth to the Moon and Round the Moon</h2>
+                                            <h6>By Jules Verne </h6>
+                                            <div class="button-class">
+                                                <a href="images/12. From the Earth to the Moon and Round the Moon author Jules Verne.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="centralized">
+                                        <div class="bg-grey" data-aos="fade-up" data-aos-duration="1000">
+                                            <div class="bg-pic catgories-img">
+                                                <img src="images\thenewatlantis.png">
+                                            </div>
+                                            <h2>New Atlantis</h2>
+                                            <h6>By Francis Bacon </h6>
+                                            <div class="button-class">
+                                                <a href="images/06. New Atlantis author Francis Bacon.pdf" target="_blank">Read</a>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="wrapper">
+        <div class="last-flex">
+            <div class="last-logo footer-col">
+                <div class="footer-logo">
+                    <img src="images\footer-logo.png">
+                </div>
+                <p>Sip, Savor, and Read - Unwind at our Cozy Book Cafe.Reading is a beautiful and enriching hobby, and these short lines aim to capture the essence of its magic.</p>
+            </div>
+            <div class="last-main footer-20">
+                <div class="left-content">
+                    <h4>Catagories</h4>
+                    <ul>
+                        <li><a href="">THRILLER</a></li>
+                        <li><a href="">VAMPIRE</a></li>
+                        <li><a href="">HISTORICAL</a></li>
+                        <li><a href="">SCI-FI</a></li>
+                        <li><a href="">DARK FICTION</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="left-content footer-20">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="bookcafe.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="catagories.html">READ BOOKS</a></li>
+                    <li><a href="formpage.html">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="left-content footer-col">
+                <h4>Contact information</h4>
+                <p>ADDRESS: Pk 15 Soanierana Route De Toamasina Ambohimangakely, Antananarivo, Madagascar</p>
+                <p>PHONE:</p>
+                <div class="soc-icons">
+                    <h4>Social Icons</h4>
+                    <a href=""> <span><i class="fa-brands fa-instagram"></i></span></a>
+                    <a href=""> <span><i class="fa-brands fa-facebook"></i></span></a>
+                    <a href=""> <span><i class="fa-brands fa-twitter"></i></span></a>
+                    <a href=""> <span><i class="fa-brands fa-youtube"></i></span></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="end-main">
+        <div class="ending-main">
+            <h5>Copyright 2023 BookCafe. All Rights Reserved.</h5>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
